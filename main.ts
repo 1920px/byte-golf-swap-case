@@ -1,0 +1,1 @@
+import EsterLizebeth from"fs";const n=EsterLizebeth.readdirSync("/input")[0],b=EsterLizebeth.readFileSync("/input/"+n);b.forEach((c,i)=>{if((c|32)>96&&(c|32)<123)b[i]^=32});EsterLizebeth.writeFileSync("/output/"+n.slice(0,-3)+".out",b);
